@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luki — Web Developer</title>
+<meta name="description" content="Portofolio Luki, Web Developer yang berfokus pada HTML, CSS, PHP, MySQL, dan Laravel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__brand">luki<span class="dot">.</span>dev</a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about">// tentang</a>
+      <a href="#skills">// keahlian</a>
+      <a href="#projects">// proyek</a>
+      <a href="#contact">// kontak</a>
+    </nav>
+    <a href="#contact" class="nav__cta">Hubungi Saya</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="bg-glow"><span></span><span></span></div>
+    <div class="hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow reveal" style="--d:0s">$ whoami</p>
+        <h1 class="hero__title reveal" style="--d:.08s">
+          Halo, saya <span class="accent">Luki</span>.<br>
+          Saya membangun sistem<br>
+          di balik layar<span class="caret">_</span>
+        </h1>
+        <p class="hero__desc reveal" style="--d:.16s">
+          Web Developer yang fokus merancang dan membangun aplikasi berbasis
+          <strong>PHP</strong> &amp; <strong>Laravel</strong>, ditopang struktur data yang rapi di
+          <strong>MySQL</strong>, serta antarmuka yang bersih dengan <strong>HTML</strong> &amp; <strong>CSS</strong>.
+        </p>
+        <div class="hero__actions reveal" style="--d:.24s">
+          <a href="#projects" class="btn btn--primary">Lihat Proyek</a>
+          <a href="#contact" class="btn btn--ghost">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <div class="hero__terminal reveal" style="--d:.3s">
+        <div class="terminal">
+          <div class="terminal__bar">
+            <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+            <span class="terminal__title">luki@server: ~/portfolio</span>
+          </div>
+          <div class="terminal__body">
+            <p><span class="prompt">$</span> php artisan make:developer Luki</p>
+            <p class="terminal__type" id="typeLine"></p>
+            <p class="terminal__out">Developer created successfully.</p>
+            <p><span class="prompt">$</span> <span class="blink">_</span></p>
+          </div>
+        </div>
+        <div class="avatar-card">
+          <div class="avatar">LK</div>
+          <div class="avatar-meta">
+            <p class="avatar-name">Luki</p>
+            <p class="avatar-role">Web &amp; Backend Developer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <p class="eyebrow reveal">// tentang saya</p>
+    <div class="about__grid">
+      <h2 class="section__title reveal" style="--d:.06s">
+        Menulis kode yang jelas,<br>
+        merancang sistem yang tahan lama.
+      </h2>
+      <div class="about__body">
+        <p class="reveal" style="--d:.1s">
+          Saya Luki, seorang Web Developer yang senang menerjemahkan kebutuhan
+          bisnis menjadi aplikasi web yang fungsional dan mudah dikelola. Perjalanan
+          saya dimulai dari mempelajari struktur dasar web — HTML dan CSS — lalu
+          berkembang ke sisi server dengan PHP, pengelolaan data melalui MySQL,
+          hingga membangun aplikasi berskala lebih besar menggunakan Laravel.
+        </p>
+        <p class="reveal" style="--d:.16s">
+          Saya percaya bahwa developer yang baik tidak hanya membuat sesuatu
+          "berjalan", tapi juga memastikan kodenya bisa dipahami dan
+          dikembangkan oleh orang lain di kemudian hari. Itu sebabnya saya
+          selalu memperhatikan struktur database, keterbacaan kode, dan
+          pengalaman pengguna secara bersamaan.
+        </p>
+        <div class="stat-row reveal" style="--d:.22s">
+          <div class="stat"><span class="stat__num" data-target="10" data-suffix="+">0</span><span class="stat__label">Proyek Dikerjakan</span></div>
+          <div class="stat"><span class="stat__num" data-target="5">0</span><span class="stat__label">Teknologi Utama</span></div>
+          <div class="stat"><span class="stat__num" data-target="100" data-suffix="%">0</span><span class="stat__label">Kode Buatan Sendiri</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section--alt" id="skills">
+    <p class="eyebrow reveal">SELECT * FROM skills;</p>
+    <h2 class="section__title reveal" style="--d:.06s">Keahlian Teknis</h2>
+
+    <div class="skills__grid">
+      <div class="skill-card reveal" style="--d:.05s">
+        <div class="skill-card__head">
+          <span class="skill-card__tag">markup</span>
+          <span class="skill-card__level">Mahir</span>
+        </div>
+        <h3>HTML</h3>
+        <p>Menyusun struktur halaman yang semantik, mudah diakses, dan ramah SEO.</p>
+        <div class="bar"><span style="--fill:90%"></span></div>
+      </div>
+
+      <div class="skill-card reveal" style="--d:.1s">
+        <div class="skill-card__head">
+          <span class="skill-card__tag">style</span>
+          <span class="skill-card__level">Mahir</span>
+        </div>
+        <h3>CSS</h3>
+        <p>Membangun tampilan responsif dan konsisten dari mobile hingga desktop.</p>
+        <div class="bar"><span style="--fill:88%"></span></div>
+      </div>
+
+      <div class="skill-card reveal" style="--d:.15s">
+        <div class="skill-card__head">
+          <span class="skill-card__tag">server-side</span>
+          <span class="skill-card__level">Mahir</span>
+        </div>
+        <h3>PHP</h3>
+        <p>Menulis logika backend, autentikasi, dan proses data sisi server.</p>
+        <div class="bar"><span style="--fill:85%"></span></div>
+      </div>
+
+      <div class="skill-card reveal" style="--d:.2s">
+        <div class="skill-card__head">
+          <span class="skill-card__tag">database</span>
+          <span class="skill-card__level">Mahir</span>
+        </div>
+        <h3>MySQL</h3>
+        <p>Merancang skema database, query, relasi tabel, dan optimasi data.</p>
+        <div class="bar"><span style="--fill:87%"></span></div>
+      </div>
+
+      <div class="skill-card skill-card--wide reveal" style="--d:.25s">
+        <div class="skill-card__head">
+          <span class="skill-card__tag">framework</span>
+          <span class="skill-card__level">Mahir</span>
+        </div>
+        <h3>Laravel</h3>
+        <p>Membangun aplikasi web berstruktur MVC secara cepat dan rapi: routing, Eloquent ORM, migration, hingga autentikasi bawaan — jadi tulang punggung sebagian besar proyek saya.</p>
+        <div class="bar"><span style="--fill:92%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <p class="eyebrow reveal">$ git log --projects --oneline</p>
+    <h2 class="section__title reveal" style="--d:.06s">Proyek Terpilih</h2>
+
+    <div class="projects__grid">
+
+      <article class="project-card reveal" style="--d:.05s">
+        <div class="project-card__top">
+          <span class="project-card__index">01</span>
+          <span class="project-card__status">production</span>
+        </div>
+        <h3>SIM Toko Online</h3>
+        <p>Sistem informasi manajemen toko untuk mencatat stok barang, transaksi penjualan, dan laporan harian/bulanan secara otomatis.</p>
+        <ul class="tag-list">
+          <li>Laravel</li><li>MySQL</li><li>Bootstrap</li>
+        </ul>
+      </article>
+
+      <article class="project-card reveal" style="--d:.1s">
+        <div class="project-card__top">
+          <span class="project-card__index">02</span>
+          <span class="project-card__status">production</span>
+        </div>
+        <h3>Perpustakaan Digital</h3>
+        <p>Aplikasi peminjaman buku online lengkap dengan pengingat jatuh tempo, riwayat peminjaman, dan panel admin untuk katalog.</p>
+        <ul class="tag-list">
+          <li>Laravel</li><li>MySQL</li><li>Blade</li>
+        </ul>
+      </article>
+
+      <article class="project-card reveal" style="--d:.15s">
+        <div class="project-card__top">
+          <span class="project-card__index">03</span>
+          <span class="project-card__status">completed</span>
+        </div>
+        <h3>Company Profile Landing Page</h3>
+        <p>Landing page perusahaan dengan animasi scroll, formulir kontak, dan tampilan yang dioptimalkan untuk perangkat mobile.</p>
+        <ul class="tag-list">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li>
+        </ul>
+      </article>
+
+      <article class="project-card reveal" style="--d:.2s">
+        <div class="project-card__top">
+          <span class="project-card__index">04</span>
+          <span class="project-card__status">completed</span>
+        </div>
+        <h3>Sistem Presensi Karyawan</h3>
+        <p>Aplikasi absensi berbasis QR Code dengan rekap kehadiran otomatis dan validasi lokasi saat check-in.</p>
+        <ul class="tag-list">
+          <li>PHP Native</li><li>MySQL</li><li>QR Code API</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--cta" id="contact">
+    <p class="eyebrow reveal">// mari terhubung</p>
+    <h2 class="section__title reveal" style="--d:.06s">
+      Punya proyek untuk<br>dikerjakan bersama?
+    </h2>
+    <p class="cta__desc reveal" style="--d:.12s">Terbuka untuk kolaborasi, proyek freelance, maupun peluang kerja penuh waktu.</p>
+    <div class="cta__actions reveal" style="--d:.18s">
+      <a href="mailto:luki.dev@email.com" class="btn btn--primary">luki.dev@email.com</a>
+      <div class="cta__socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="WhatsApp">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> Luki. Dibangun dengan HTML, CSS &amp; sedikit JavaScript.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
